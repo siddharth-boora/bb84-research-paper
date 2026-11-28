@@ -7,9 +7,9 @@ from evasion import p_evade, f_at
 NS = [1024, 2048, 4096]
 ES = [0.02, 0.05, 0.08, 0.10]
 
-# (a) Simulation vs exact calculation
+# Simulation vs exact calculation
 rng = np.random.default_rng(2026)
-print("(a) Simulated vs exact P(evade), 20,000 rounds each, check = half of sifted bits")
+print("Simulated vs exact P(evade), 20,000 rounds each, check = half of sifted bits")
 print(f"{'n':>5} {'e':>5} {'f':>5} {'sim':>7} {'exact':>7}")
 worst = 0
 for n in [1024, 4096]:
@@ -22,8 +22,8 @@ for n in [1024, 4096]:
         print(f"{n:5d} {e:5.2f} {f:5.2f} {ev:7.4f} {ex:7.4f}")
 print(f"largest gap = {worst:.1f} standard errors")
 
-# (b) Table of thresholds
-print("\n(b) Intercept fraction Eve can use, by required evasion probability")
+# Table of thresholds
+print("\nIntercept fraction Eve can use, by required evasion probability")
 hdr = ["noise_e", "n", "f_max_formula", "f_at_P50", "f_at_P90", "f_at_P99",
        "P_evade_at_f_max", "false_alarm_no_eve"]
 rows = []
@@ -39,7 +39,7 @@ with open("results/steady_thresholds.csv", "w", newline="") as fh:
     w = csv.writer(fh); w.writerow(hdr)
     w.writerows([[f"{x:.4f}" if isinstance(x, float) else x for x in r] for r in rows])
 
-# (c) Chart: P(evade) vs f, one panel per noise level, one line per n
+# Chart: P(evade) vs f, one panel per noise level, one line per n
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -67,4 +67,4 @@ fig.suptitle("Chance Eve escapes detection under steady noise (check sample = ha
              fontsize=11.5, x=0.01, ha="left")
 fig.tight_layout(rect=(0, 0, 1, 0.95))
 fig.savefig("figures/fig2.png", dpi=200)
-print("\nsaved step2_evasion_steady.png, step2_thresholds.csv")
+print("\nsaved figures/fig2.png, results/steady_thresholds.csv")
