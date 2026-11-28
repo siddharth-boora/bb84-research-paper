@@ -1,4 +1,4 @@
-"""Draws paper Figures 1, 3 and 4 from the results files. Run from the repo root: python code/make_figures.py"""
+"""Draws Figures 1, 3 and 4 from the results files. Run from the repo root"""
 import numpy as np, pandas as pd, matplotlib, os
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
