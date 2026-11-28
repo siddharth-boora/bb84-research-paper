@@ -1,7 +1,9 @@
-"""Where does drift switch from hurting to helping the adaptive Eve? (paper Figure 4 and Table 2)
-Average noise is swept from 4.5% to 10%, and the whole experiment is repeated with 5 random seeds
-to get confidence intervals. Takes about 25 minutes on 3 cores.
-Run from the repo root: python code/crossover.py"""
+"""Where does drift switch from harming to helping the adaptive Eve? (paper Figure 4 and Table 2)
+
+Tests average noise levels from 4.5% to 10%, and the whole experiment is repeated
+with 5 random seeds to get confidence intervals. Can take 10-30 minutes to run
+depending on the computer used. Run from the repo root.
+"""
 import numpy as np, csv
 from multiprocessing import Pool
 from scipy.stats import t as tdist
