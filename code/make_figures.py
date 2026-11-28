@@ -1,18 +1,18 @@
-"""Draws Figures 1, 3 and 4 from the results files. Run from the repo root"""
+"""Draws Figures 1, 3 and 4 from the results files. Run from the repo root."""
 import numpy as np, pandas as pd, matplotlib, os
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from drift import ou_paths
- 
+
 COL = {1024: "#d64545", 2048: "#2e9e5b", 4096: "#2a78d6"}
 LS = {1024: "-", 2048: "--", 4096: ":"}
- 
+
 plt.rcParams.update({"font.family": "DejaVu Sans", "font.size": 10})
 def tidy(ax):
     ax.grid(axis="y", color="#e6e6e6", lw=0.8)
     for sp in ("top", "right"): ax.spines[sp].set_visible(False)
     for sp in ("left", "bottom"): ax.spines[sp].set_color("#999999")
- 
+
 # Figure 1: example drifting noise
 rng = np.random.default_rng(3)
 fig, axes = plt.subplots(1, 2, figsize=(10, 3.4), sharey=True)
@@ -26,7 +26,7 @@ for ax, (mu, title) in zip(axes, [(0.05, "Average noise 5%"), (0.10, "Average no
 axes[0].set_ylabel("Channel noise (%)")
 axes[0].legend(frameon=False, fontsize=8.5, loc="upper left")
 fig.tight_layout(); fig.savefig("figures/fig1.png", dpi=200); plt.close(fig)
- 
+
 # Figure 3: Eve's information gain vs sample size
 d = pd.read_csv("results/drift_vs_steady.csv")
 style = {"steady, fixed f": ("#8a8a8a", "--", "s", "Steady noise"),
@@ -44,8 +44,8 @@ axes[0].set_ylabel("Eve's information gain (% of qubits)")
 h, l = axes[0].get_legend_handles_labels()
 fig.legend(h, l, frameon=False, fontsize=9, loc="lower center", ncol=3)
 fig.tight_layout(rect=(0, 0.08, 1, 1)); fig.savefig("figures/fig3.png", dpi=200); plt.close(fig)
- 
-# Figure 4: crossover with error bands (needs step 7)
+
+# Figure 4: crossover with confidence intervals (needs results/crossover_runs.csv)
 if os.path.exists("results/crossover_runs.csv"):
     u = pd.read_csv("results/crossover_runs.csv")
     fig, ax = plt.subplots(figsize=(7, 4))
@@ -62,4 +62,3 @@ if os.path.exists("results/crossover_runs.csv"):
     ax.legend(frameon=False, fontsize=9, loc="lower right", bbox_to_anchor=(1, 0.08)); tidy(ax)
     fig.tight_layout(); fig.savefig("figures/fig4.png", dpi=200); plt.close(fig)
 print("done")
- 
