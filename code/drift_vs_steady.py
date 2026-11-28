@@ -1,5 +1,5 @@
-"""Drifting vs steady noise at 1024, 2048 and 4096 qubits per round (data for paper Figure 3).
-Run from the repo root: python code/drift_vs_steady.py"""
+"""Drifting vs steady noise at 1024, 2048 and 4096 qubits per round (data for Figure 3).
+Run from the repo root"""
 import numpy as np, csv
 from drift import ou_paths, pass_table, curves, gain_at
  
