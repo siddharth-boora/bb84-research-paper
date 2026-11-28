@@ -1,4 +1,4 @@
-(a) Rath Table I check: no noise, ~50,000 sifted bits, 50 trials
+Rath Table 1 check: no noise, ~50,000 sifted bits, 50 trials
    f    mean     std             95% CI  theory    Rath
  0.0  0.0000  0.0000   [0.0000, 0.0000]   0.000   0.000
  0.1  0.0252  0.0007   [0.0250, 0.0254]   0.025   0.025
@@ -6,7 +6,7 @@
  0.5  0.1250  0.0015   [0.1246, 0.1255]   0.125   0.124
  1.0  0.2499  0.0021   [0.2493, 0.2504]   0.250   0.250
 
-(b) With channel noise, 4096 qubits, all sifted bits, 2000 trials
+With channel noise, 4096 qubits, all sifted bits, 2000 trials
     e    f     sim  theory
  0.02  0.0  0.0201  0.0200
  0.02  0.3  0.0917  0.0920
@@ -18,7 +18,7 @@
  0.10  0.3  0.1599  0.1600
  0.10  1.0  0.3003  0.3000
 
-(c) Qiskit cross-check (no noise): one circuit per qubit, Eve measures mid-circuit
+Qiskit cross-check (no noise): one circuit per qubit, Eve measures mid-circuit
 f=0.0: Qiskit QBER 0.0000 on 8038 sifted bits (theory 0.000)
 f=0.5: Qiskit QBER 0.1199 on 8041 sifted bits (theory 0.125)
 f=1.0: Qiskit QBER 0.2528 on 8059 sifted bits (theory 0.250)
