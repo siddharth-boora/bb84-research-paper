@@ -12,7 +12,7 @@ pip install -r requirements.txt
 
 ## Reproducing the results
 
-Run from the main folder:
+Run from the repo root:
 
 ```bash
 python code/validate.py > results/validation.txt
