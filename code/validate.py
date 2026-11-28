@@ -1,6 +1,6 @@
 """Check the simulator (Section 2.6). Run from the repo root: python code/validate.py > results/validation.txt
 
-Reproduce Rath et al. (arXiv:2603.27278) Table I: no noise, 50,000 sifted bits per trial, 50 trials.
+Reproduce Rath et al. (arXiv:2603.27278) Table 1: no noise, 50,000 sifted bits per trial, 50 trials.
 Check QBER = e + (f/4)(1-2e) with channel noise (Equation 1 in the paper).
 Compare with a Qiskit circuit simulation, with Eve measuring in the middle of the circuit.
 """
@@ -8,7 +8,7 @@ import numpy as np
 from bb84 import run_bb84, qber_theory
 
 rng = np.random.default_rng(42)
-print("Rath Table I check: no noise, ~50,000 sifted bits, 50 trials")
+print("Rath Table 1 check: no noise, ~50,000 sifted bits, 50 trials")
 print(f"{'f':>4} {'mean':>7} {'std':>7} {'95% CI':>18} {'theory':>7} {'Rath':>7}")
 rath = {0.0: 0.000, 0.1: 0.025, 0.2: 0.050, 0.5: 0.124, 1.0: 0.250}
 for f, r in rath.items():
