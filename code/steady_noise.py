@@ -1,4 +1,4 @@
-"""Steady noise: Eve's chance of passing the 11% check (paper Figure 2 and Table 1).
+"""Steady noise: Eve's chance of passing the 11% check (Figure 2 and Table 1).
 Run from the repo root: python code/steady_noise.py > results/steady_noise.txt"""
 import numpy as np, csv
 from bb84 import run_bb84, f_max
