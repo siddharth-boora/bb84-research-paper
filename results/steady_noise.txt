@@ -1,4 +1,4 @@
-(a) Simulated vs exact P(evade), 20,000 rounds each, check = half of sifted bits
+Simulated vs exact P(evade), 20,000 rounds each, check = half of sifted bits
     n     e     f     sim   exact
  1024  0.02  0.30  0.8397  0.8405
  1024  0.05  0.25  0.5896  0.5874
@@ -10,7 +10,7 @@
  4096  0.10  0.05  0.5038  0.5045
 largest gap = 1.6 standard errors
 
-(b) Intercept fraction Eve can use, by required evasion probability
+Intercept fraction Eve can use, by required evasion probability
 e=0.02 n= 1024  f_max=0.375  P50=0.377  P90=0.279  P99=0.210  P(evade|f_max)=0.511  false alarm=0.0000
 e=0.02 n= 2048  f_max=0.375  P50=0.376  P90=0.306  P99=0.253  P(evade|f_max)=0.507  false alarm=0.0000
 e=0.02 n= 4096  f_max=0.375  P50=0.375  P90=0.325  P99=0.286  P(evade|f_max)=0.505  false alarm=0.0000
@@ -24,4 +24,4 @@ e=0.10 n= 1024  f_max=0.050  P50=0.053  P90=0.000  P99=0.000  P(evade|f_max)=0.5
 e=0.10 n= 2048  f_max=0.050  P50=0.051  P90=0.000  P99=0.000  P(evade|f_max)=0.507  false alarm=0.2236
 e=0.10 n= 4096  f_max=0.050  P50=0.051  P90=0.000  P99=0.000  P(evade|f_max)=0.505  false alarm=0.1439
 
-saved step2_evasion_steady.png, step2_thresholds.csv
+saved figures/fig2.png, results/steady_thresholds.csv
