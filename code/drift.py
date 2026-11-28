@@ -1,8 +1,8 @@
 """Drifting channel noise and Eve's strategies (Sections 2.3 and 2.4).
  
 Noise follows the Ornstein-Uhlenbeck model from Mordarski et al. (arXiv:2610.01792),
-Equation 3 in the paper:
-        e[t+1] = e[t] + kappa*(mu - e[t]) + sigma*(random normal number)
+Equation 3 in the research paper:
+e[t+1] = e[t] + kappa*(mu - e[t]) + sigma*(random normal number)
 The noise is kept between 1% and 30%.
 A round is aborted if the measured QBER on the check sample is above 11%.
 """
