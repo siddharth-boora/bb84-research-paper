@@ -16,7 +16,7 @@ Siddharth Boora, High School
 
 **KEYWORDS:** BB84, cryptography, eavesdropping, qubits, noise
 
-**OVERVIEW:** Real quantum communication channels have noise that drifts over time, and an eavesdropper may try to hide in that noise. Using simulations of the BB84 protocol, we found that drifting noise actually makes an intercept-resend eavesdropper easier to catch on cleaner channels, and only helps the eavesdropper when average noise is above about 6% to 7.4%.
+**OVERVIEW:** Real quantum communication channels have noise that drifts over time, and an eavesdropper may try to hide in that noise. Using simulations of the BB84 protocol, we found that drifting noise actually makes an intercept-resend eavesdropper easier to catch on cleaner channels, and only helps the eavesdropper when average noise is above about 6.1% to 7.4%.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
