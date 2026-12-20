@@ -3,7 +3,7 @@ Drifting channel noise reduces eavesdropper information gain at low noise levels
 :::
 
 ::: {custom-style="JAuthors"}
-Siddharth Boora^1^
+Siddharth Boora^1^, [Senior Author]^1^
 :::
 
 ^1^ Walnut High School, Walnut, California
@@ -16,7 +16,7 @@ Siddharth Boora, High School
 
 **KEYWORDS:** BB84, cryptography, eavesdropping, qubits, noise
 
-**OVERVIEW:** [Write a 2- to 3-sentence overview of the study in your own words. JEI uses it as the blurb on its website.]
+**OVERVIEW:** Real quantum communication channels have noise that drifts over time, and an eavesdropper may try to hide in that noise. Using simulations of the BB84 protocol, we found that drifting noise actually makes an intercept-resend eavesdropper easier to catch on cleaner channels, and only helps the eavesdropper when average noise is above about 6% to 7.4%.
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -53,6 +53,8 @@ Our findings refute our initial hypothesis that drifting channel noise universal
 Additionally, increasing the number of qubits per round shifts the crossover threshold upward from 6.1% to 7.4%. Larger check samples yield more precise QBER estimates, which penalizes Eve when noise spikes upward under drift and widens the range of operating conditions where drift protects the channel. For operators of practical quantum key distribution systems, these results emphasize two actionable security measures: maintaining baseline hardware and channel error rates well below the 6% crossover regime, and utilizing larger check sample sizes per round to minimize statistical uncertainty.
 
 Several limitations of this simulation model should be noted when extrapolating to physical hardware. First, we restricted Eve to a basic intercept-resend strategy; more sophisticated collective or machine-learned attacks could potentially extract higher information gains under drift (7). Second, we quantified Eve's success via raw information gain on non-aborted rounds rather than computing asymptotic or finite-key secret key rates (8). Third, our channel model incorporated only bit-flip errors and did not simulate photon loss, dark counts, or detector dead time. At 10% average noise, approximately 45% of rounds aborted naturally even without eavesdropping, meaning practical systems would rarely operate at such high baseline error rates. Finally, channel drift was modeled exclusively as a continuous Ornstein–Uhlenbeck process; physical networks subjected to abrupt step-changes or non-Gaussian environmental disturbances may exhibit different crossover thresholds. Future studies should incorporate finite-key secret key rate calculations, realistic optical loss models, and stronger eavesdropping attacks.
+
+In summary, we found that drifting channel noise does not uniformly help an intercept-resend eavesdropper. Drift reduced Eve's information gain on cleaner channels and increased it only when the average noise was above a crossover level of 6.1% to 7.4%, which rose with the number of qubits per round. These results suggest that keeping channel error rates low and using larger check samples are simple ways to limit the advantage that noise drift could give an eavesdropper in practical quantum key distribution systems.
 
 # Materials and Methods
 
@@ -96,7 +98,7 @@ The simulation was written in Python and validated against the intercept-resend 
 
 # Acknowledgments
 
-[Add acknowledgements here, such as people who gave minor help or funding sources. JEI says mentors who helped write the manuscript should be listed as authors instead.]
+We thank Mordarski et al. for the drifting-noise model on which this work was built, and the developers of Qiskit for the open-source tools used in our circuit-level validation.
 
 # References
 
