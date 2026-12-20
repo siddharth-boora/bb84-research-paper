@@ -108,7 +108,7 @@ We thank Mordarski et al. for the drifting noise model we used, and the Qiskit d
 
 3\. Fiorini, Francesco, et al. "Estimating Interception Density in the BB84 Protocol: A Study with a Noisy Quantum Simulator." *Future Internet*, vol. 16, no. 8, 2024, p. 275. https://doi.org/10.3390/fi16080275
 
-4\. Fiorini, Francesco, et al. "Threshold-Based Eavesdropper Detection for Partial Intercept-Resend Attack in Noisy BB84 Quantum Key Distribution." *Computer Networks*, 2026, 112058. https://doi.org/10.1016/j.comnet.2026.112058
+4\. Fiorini, Francesco, et al. "Threshold-Based Eavesdropper Detection for Partial Intercept-Resend Attack in Noisy BB84 Quantum Key Distribution." *Computer Networks*, vol. 277, Mar. 2026, 112058. https://doi.org/10.1016/j.comnet.2026.112058
 
 5\. Yuan, Z. L., and A. J. Shields. "Continuous Operation of a One-Way Quantum Key Distribution System over Installed Telecom Fibre." *Optics Express*, vol. 13, no. 2, 2005, pp. 660-665. https://doi.org/10.1364/OPEX.13.000660
 
