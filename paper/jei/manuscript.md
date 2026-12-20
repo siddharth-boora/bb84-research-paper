@@ -1,16 +1,22 @@
-::: {custom-style="Title"}
+::: {custom-style="JTitle"}
 Drifting channel noise reduces eavesdropper information gain at low noise levels in the BB84 protocol
 :::
 
-::: {custom-style="Author"}
+::: {custom-style="JAuthors"}
 Siddharth Boora^1^
 :::
 
-::: {custom-style="Affiliation"}
-^1^Walnut High School, Walnut, California
+^1^ Walnut High School, Walnut, California
+
+::: {custom-style="JBold"}
+Student Authors
 :::
 
-**Keywords:** BB84, quantum key distribution, eavesdropping, intercept-resend attack, quantum bit error rate, channel noise, Ornstein–Uhlenbeck process
+Siddharth Boora, High School
+
+**KEYWORDS:** BB84, cryptography, eavesdropping, qubits, noise
+
+**OVERVIEW:** [Write a 2- to 3-sentence overview of the study in your own words. JEI uses it as the blurb on its website.]
 
 ```{=openxml}
 <w:p><w:r><w:br w:type="page"/></w:r></w:p>
@@ -88,7 +94,7 @@ To find the crossover point, we repeated the comparison for the adaptive strateg
 
 The simulation was written in Python and validated against the intercept-resend results of Rath *et al.* (9), giving a QBER of 2.52% at *f* = 0.1 compared with the theoretical 2.5%, and against Equation 1 with channel noise included. A smaller circuit-level version built in Qiskit (11), with Eve measuring in the middle of the circuit, gave matching results. All code is available at https://github.com/siddharth-boora/bb84-research-paper.
 
-# Acknowledgements
+# Acknowledgments
 
 [Add acknowledgements here, such as people who gave minor help or funding sources. JEI says mentors who helped write the manuscript should be listed as authors instead.]
 
@@ -122,21 +128,19 @@ The simulation was written in Python and validated against the intercept-resend 
 
 ![](fig1.png){width=6.5in}
 
-**Figure 1: Drifting and steady channel noise over a session.** Channel noise level (%) in each of the 50 rounds of three example sessions simulated with the Ornstein–Uhlenbeck drift model (colored lines), compared with steady noise at the same average (grey dashed line), for average noise levels of 5% (left) and 10% (right). The solid horizontal line marks the 11% abort threshold.
+**Figure 1. Drifting and steady channel noise over a session.** Channel noise level (%) in each of the 50 rounds of three example sessions simulated with the Ornstein–Uhlenbeck drift model (colored lines), compared with steady noise at the same average (grey dashed line), for average noise levels of 5% (left) and 10% (right). The solid horizontal line marks the 11% abort threshold.
 
 ![](fig2.png){width=6.5in}
 
-**Figure 2: Eve's probability of passing the check under steady noise.** Probability that the measured QBER stays at or below the 11% threshold, plotted against the fraction of qubits Eve intercepts (*f*), for steady channel noise of 2%, 5%, 8%, and 10% (panels from left to right) and rounds of 1024, 2048, and 4096 qubits. The check sample is half of the sifted bits. The vertical dashed line in each panel marks $f_{\max}$ from Equation 2.
+**Figure 2. Eve's probability of passing the check under steady noise.** Probability that the measured QBER stays at or below the 11% threshold, plotted against the fraction of qubits Eve intercepts (*f*), for steady channel noise of 2%, 5%, 8%, and 10% (panels from left to right) and rounds of 1024, 2048, and 4096 qubits. The check sample is half of the sifted bits. The vertical dashed line in each panel marks $f_{\max}$ from Equation 2.
 
 ![](fig3.png){width=6.5in}
 
-**Figure 3: Eve's information gain under steady and drifting noise.** Eve's largest information gain (% of all qubits read in non-aborted rounds) while causing at most 5 extra aborted rounds per 100, plotted against the number of qubits sent per round, for steady noise, drifting noise with a fixed (non-adaptive) Eve, and drifting noise with an adaptive Eve, at 5% (left) and 10% (right) average noise.
+**Figure 3. Eve's information gain under steady and drifting noise.** Eve's largest information gain (% of all qubits read in non-aborted rounds) while causing at most 5 extra aborted rounds per 100, plotted against the number of qubits sent per round, for steady noise, drifting noise with a fixed (non-adaptive) Eve, and drifting noise with an adaptive Eve, at 5% (left) and 10% (right) average noise.
 
 ![](fig4.png){width=5.5in}
 
-**Figure 4: Crossover between drift harming and helping the adaptive eavesdropper.** Adaptive Eve's information gain under drifting noise minus her information gain under steady noise (percentage points), plotted against average channel noise (%). Values below zero mean drift harms Eve; values above zero mean drift helps Eve. Lines show the mean of 5 independent runs (1,500 sessions of 50 rounds each per point) and shaded areas show 95% confidence intervals.
-
-**Table 1: Largest attack fraction that passes the check at least 90% of the time under steady noise.** $f_{\max}$ is the attack fraction at which the expected QBER equals 11% (Equation 2).
+**Figure 4. Crossover between drift harming and helping the adaptive eavesdropper.** Adaptive Eve's information gain under drifting noise minus her information gain under steady noise (percentage points), plotted against average channel noise (%). Values below zero mean drift harms Eve; values above zero mean drift helps Eve. Lines show the mean of 5 independent runs (1,500 sessions of 50 rounds each per point) and shaded areas show 95% confidence intervals.
 
 | Noise (%) | $f_{\max}$ | 1024 qubits | 2048 qubits | 4096 qubits |
 |:---:|:---:|:---:|:---:|:---:|
@@ -145,8 +149,10 @@ The simulation was written in Python and validated against the intercept-resend 
 | 8 | 0.143 | 0.034 | 0.063 | 0.086 |
 | 10 | 0.050 | 0 | 0 | 0 |
 
-**Table 2: Average noise level at which drift starts to help the adaptive eavesdropper.** Mean crossover noise level of 5 independent runs, with the 95% confidence interval in parentheses.
+**Table 1. Largest attack fraction that passes the check at least 90% of the time under steady noise.** $f_{\max}$ is the attack fraction at which the expected QBER equals 11% (Equation 2).
 
 | | 1024 qubits | 2048 qubits | 4096 qubits |
 |:---|:---:|:---:|:---:|
 | Crossover noise level (%) | 6.1 (6.0–6.3) | 6.9 (6.8–7.0) | 7.4 (7.3–7.5) |
+
+**Table 2. Average noise level at which drift starts to help the adaptive eavesdropper.** Mean crossover noise level of 5 independent runs, with the 95% confidence interval in parentheses.
